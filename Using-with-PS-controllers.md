@@ -1,0 +1,1 @@
+You can use a tool which emulates the Xbox360 controller using PS controllers, such as [DS4Windows](http://ds4windows.com/). Recommended by [tgd](https://github.com/tgd-git).
